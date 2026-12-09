@@ -9,7 +9,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@cloudflare/computer": "0.10.3",
+    "@cloudflare/computer": "0.11.4",
     "just-bash": "^3.3.0"
   },
   "devDependencies": {
